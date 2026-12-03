@@ -2805,6 +2805,10 @@
     .max-sm\:text-center {
       text-align: center;
     }
+    .max-sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
     .max-sm\:text-4xl {
       font-size: var(--text-4xl);
       line-height: var(--tw-leading, var(--text-4xl--line-height));
@@ -2956,6 +2960,9 @@
     .lg\:text-7xl {
       font-size: var(--text-7xl);
       line-height: var(--tw-leading, var(--text-7xl--line-height));
+    }
+    .lg\:text-\[1\.1rem\] {
+      font-size: 1.1rem;
     }
     .lg\:text-\[1\.2rem\] {
       font-size: 1.2rem;
