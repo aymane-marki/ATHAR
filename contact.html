@@ -4,9 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>ATHAR</title>
     <link href="./public/css/output.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="icon" href="./favicon_io/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon_io/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io/apple-touch-icon.png" />
 </head>
 
 <body class="font-serif">
@@ -22,9 +25,9 @@
                         </svg>
                     </div>
                     <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 ">
-                        <li><a href="./home.html" class="text-lg">Home</a></li>
+                        <li><a href="./index.html" class="text-lg">Home</a></li>
                         <li>
-                            <a href="./index.html" class="hover:text-amber-800 text-lg hover:bg-white">Our
+                            <a href="./programs.html" class="hover:text-amber-800 text-lg hover:bg-white">Our
                                 Programs</a>
                             <ul class="p-2">
                                 <li><a class="hover:text-amber-800 text-lg hover:bg-white">Psychological</a></li>
@@ -44,11 +47,11 @@
             </div>
             <div class="navbar-center hidden lg:flex">
                 <ul class="menu menu-horizontal px-1 flex gap-8">
-                    <li><a href="./home.html" class="hover:text-amber-800 text-lg hover:bg-white ">Home</a>
+                    <li><a href="./index.html" class="hover:text-amber-800 text-lg hover:bg-white ">Home</a>
                     </li>
                     <li>
                         <details>
-                            <summary class="hover:text-amber-800 text-lg hover:bg-white"><a href="./index.html">Our
+                            <summary class="hover:text-amber-800 text-lg hover:bg-white"><a href="./programs.html">Our
                                     Programs</a></summary>
                             <ul class="p-1 bg-base-100 w-40 z-1">
                                 <li><a class="hover:text-amber-800 text-lg hover:bg-white">Psychological</a></li>
@@ -66,151 +69,162 @@
                 </ul>
             </div>
             <div class="navbar-end">
-                <a class="btn rounded-3xl text-lg text-white bg-amber-800 px-5">Get Support</a>
+                <a href="./contact.html" class="btn rounded-3xl text-lg text-white bg-amber-800 px-5">Get Support</a>
             </div>
         </div>
     </header>
     <main>
-        <section class="py-8 pl-10 flex flex-col gap-5 bg-orange-100">
+        <section class="py-8 pl-10 flex flex-col gap-5 bg-[#acb298]">
             <p class="font-semibold text-sm text-amber-800">CONFIDENTIAL CONTACT & APPOINTMENTS</p>
             <h2 class="font-semibold text-5xl">Reaching out is a <em class="text-amber-800">first step.</em></h2>
-            <p class="text-xs lg:w-[50%] leading-loose">Whatever your situation, you deserve to be listened to and
+            <p class="text-sm lg:w-[50%] leading-loose">Whatever your situation, you deserve to be listened to and
                 supported. All requests are
                 handled privately by authorized ATHAR staff and are never displayed publicly.</p>
         </section>
-        <section class=" flex py-10 px-8 gap-10 max-sm:flex-col">
-            <div class="flex flex-col gap-5 bg-orange-50 border rounded-2xl p-10 lg:w-[80%] h-fit">
-                <div class=" flex flex-col gap-3">
-                    <h2 class="font-semibold text-[1.7rem]">Request support or an appointment</h2>
-                    <p class="text-sm">Share only what feels comfortable. You may use a pseudonym.</p>
-                </div>
-                <div class="flex lg:items-center lg:gap-17 max-sm:gap-5 max-sm:flex-col">
+        <form action="">
+            <section class=" flex py-10 px-8 gap-10 max-sm:flex-col">
+
+                <div class="flex flex-col gap-5 bg-orange-50 border rounded-2xl p-10 lg:w-[80%] h-fit">
+                    <div class=" flex flex-col gap-3">
+                        <h2 class="font-semibold text-[1.7rem] text-amber-900">Request support or an appointment</h2>
+                        <p class="text-sm">Share only what feels comfortable. You may use a pseudonym.</p>
+                    </div>
+                    <div class="flex lg:items-center lg:gap-17 max-sm:gap-5 max-sm:flex-col">
+
+                        <div class="flex flex-col gap-2 ">
+                            <label class="text-xs pr-10" for="">Name or optional pseudonym</label>
+                            <input type="text" class="input outline-none" placeholder="e.g., Salma or a pseudonym"
+                                name="" id="">
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="pr-31 text-xs" for="">Email or phone</label>
+                            <input type="text" class="input outline-none" placeholder="Safe email or phone number"
+                                name="" id="">
+                        </div>
+                    </div>
+                    <div class="flex lg:gap-18 max-sm:gap-5 max-sm:flex-col">
+                        <div class="flex flex-col gap-2">
+                            <label class="pr-15 max-sm:w-fit text-xs" for="">Preferred contact method</label>
+                            <select class="select  outline-none" name="" id="">
+                                <option hidden value="">Contact Method</option>
+                                <option value="">Email</option>
+                                <option value="">WhatsApp</option>
+                                <option value="">Phone Number</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="pr-20 lg:w-[16vw] max-sm:w-fit text-xs" for="">Preferred language</label>
+                            <select class="select outline-none " name="" id="">
+                                <option hidden value="">Language</option>
+                                <option value="">Arabic</option>
+                                <option value="">English</option>
+                                <option value="">French</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="flex lg:gap-15 max-sm:gap-5 max-sm:flex-col">
+                        <div class="flex flex-col gap-2">
+                            <label class="pr-10 lg:w-[16vw] max-sm:w-fit text-xs" for="">Type of support requested
+                            </label>
+                            <select class="select  outline-none" name="" id="">
+                                <option hidden value="">Select a Program</option>
+                                <option value="">Psychological support</option>
+                                <option value="">Legal Support</option>
+                                <option value="">Professional Empowerment</option>
+                                <option value="">Group Support Meetings</option>
+                            </select>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <label class="text-xs lg:w-[17vw] max-sm:w-fit pr-8" for="">Request an appointment</label>
+                            <input type="date" class="input outline-none" placeholder="e.g., Salma or a pseudonym"
+                                name="" id="">
+                        </div>
+                    </div>
                     <div class="flex flex-col gap-2 ">
-                        <label class="text-xs pr-10" for="">Name or optional pseudonym</label>
-                        <input type="text" class="input outline-none" placeholder="e.g., Salma or a pseudonym" name=""
-                            id="">
+                        <label class="text-xs" for="">Message </label>
+                        <textarea class="textarea" placeholder="Tell us briefly how we can support you..." name="" id=""
+                            rows="3"></textarea>
                     </div>
-                    <div class="flex flex-col gap-2">
-                        <label class="pr-31 text-xs" for="">Email or phone</label>
-                        <input type="text" class="input outline-none" placeholder="Safe email or phone number" name=""
-                            id="">
+                    <div class="flex items-center justify-center gap-4">
+                        <input type="checkbox" name="" id="">
+                        <p class="text-sm">I consent to ATHAR securely saving this request and notifying authorized <br>
+                            support staff so
+                            they can respond to me confidentially.</p>
                     </div>
-                </div>
-                <div class="flex lg:gap-18 max-sm:gap-5 max-sm:flex-col">
-                    <div class="flex flex-col gap-2">
-                        <label class="pr-15 max-sm:w-fit text-xs" for="">Preferred contact method</label>
-                        <select class="select  outline-none" name="" id="">
-                            <option hidden value="">Contact Method</option>
-                            <option value="">Email</option>
-                            <option value="">WhatsApp</option>
-                            <option value="">Phone Number</option>
-                        </select>
-                    </div>
-                    <div class="flex flex-col gap-2">
-                        <label class="pr-20 lg:w-[16vw] max-sm:w-fit text-xs" for="">Preferred language</label>
-                        <select class="select outline-none " name="" id="">
-                            <option hidden value="">Language</option>
-                            <option value="">Arabic</option>
-                            <option value="">English</option>
-                            <option value="">French</option>
-                        </select>
+                    <div class="flex justify-end">
+                        <button class=" bg-amber-900 text-white  rounded-3xl text-sm btn">Send Request </button>
                     </div>
                 </div>
-                <div class="flex lg:gap-15 max-sm:gap-5 max-sm:flex-col">
-                    <div class="flex flex-col gap-2">
-                        <label class="pr-10 lg:w-[16vw] max-sm:w-fit text-xs" for="">Type of support requested </label>
-                        <select class="select  outline-none" name="" id="">
-                            <option hidden value="">Select a Program</option>
-                            <option value="">Psychological support</option>
-                            <option value="">Legal Support</option>
-                            <option value="">Professional Empowerment</option>
-                            <option value="">Group Support Meetings</option>
-                        </select>
+                <div class="flex flex-col gap-5">
+                    <div class="flex flex-col gap-4 p-8 bg-[#acb298] rounded-3xl">
+                        <h2 class="font-semibold text-3xl text-amber-900">* Emergency Notice</h2>
+                        <p class="text-sm leading-loose">This website is not an emergency response service. If you or
+                            someone you know is in immediate danger, please contact verified
+                            local emergency resources right away:</p>
+                        <p class="text-lg"><span class="font-bold">Emergency Police / Medical:</span> 112 or 911 (local
+                            emergency line)</p>
+                        <p class="text-lg"><span class="font-bold">National Women's Support Hotline: </span> 8383 (24/7
+                            confidential)</p>
+                        <p class="text-lg"><span class="font-bold">Safe Shelter Coordination:</span> 1919</p>
                     </div>
-                    <div class="flex flex-col gap-2">
-                        <label class="text-xs lg:w-[17vw] max-sm:w-fit pr-8" for="">Request an appointment</label>
-                        <input type="date" class="input outline-none" placeholder="e.g., Salma or a pseudonym" name=""
-                            id="">
-                    </div>
-                </div>
-                <div class="flex flex-col gap-2 ">
-                    <label class="text-xs" for="">Message </label>
-                    <textarea class="textarea" placeholder="Tell us briefly how we can support you..." name="" id=""
-                        rows="3"></textarea>
-                </div>
-                <div class="flex items-center justify-center gap-4">
-                    <input type="checkbox" name="" id="">
-                    <p class="text-sm">I consent to ATHAR securely saving this request and notifying authorized <br>
-                        support staff so
-                        they can respond to me confidentially.</p>
-                </div>
-                <div class="flex justify-end">
-                    <p class=" bg-amber-900 text-white  rounded-3xl text-sm btn">Send Request </p>
-                </div>
-            </div>
-            <div class="flex flex-col gap-5">
-                <div class="flex flex-col gap-4 p-8 bg-orange-100 rounded-3xl">
-                    <h2 class="font-semibold text-3xl text-amber-900">* Emergency Notice</h2>
-                    <p class="text-sm leading-loose">This website is not an emergency response service. If you or
-                        someone you know is in immediate danger, please contact verified
-                        local emergency resources right away:</p>
-                    <p class="text-lg"><span class="font-bold">Emergency Police / Medical:</span> 112 or 911 (local
-                        emergency line)</p>
-                    <p class="text-lg"><span class="font-bold">National Women's Support Hotline: </span> 8383 (24/7
-                        confidential)</p>
-                    <p class="text-lg"><span class="font-bold">Safe Shelter Coordination:</span> 1919</p>
-                </div>
-                <div class="flex flex-col gap-4 p-8 bg-orange-100 rounded-3xl">
-                    <h2 class="font-semibold text-3xl text-amber-900">Center Information</h2>
-                    <p class="text-sm leading-loose"><i
-                            class="bi bi-envelope pr-2 text-[1rem] text-amber-900"></i>SUPPORT EMAIL <br>
-                        support@athar-center.org</p>
-                    <p class="text-sm leading-loose"><i
-                            class="bi bi-clock pr-2 text-[1rem] text-amber-900"></i>LISTENING HOURS <br> Sun–Thu, 9:00
-                        AM–5:00 PM</p>
-                    <p class="text-sm leading-loose"><i class="bi bi-geo-alt pr-2 text-[1rem] text-amber-900"></i>CENTER
-                        LOCATION <br> Al-Yasmin Community Hub, Suite 4 (By
-                        confidential appointment)</p>
-                    <hr>
-                    <div class="flex gap-5">
-                        <span>CONNECT:</span>
-                        <a class="text-amber-900" href="">Instagram</a>
-                        <a class="text-amber-900" href="">LinkedIn</a>
+                    <div class="flex flex-col gap-4 p-8 bg-[#acb298] rounded-3xl">
+                        <h2 class="font-semibold text-3xl text-amber-900">Center Information</h2>
+                        <p class="text-sm leading-loose"><i
+                                class="bi bi-envelope pr-2 text-[1rem] text-amber-900"></i>SUPPORT EMAIL <br>
+                            support@athar-center.org</p>
+                        <p class="text-sm leading-loose"><i
+                                class="bi bi-clock pr-2 text-[1rem] text-amber-900"></i>LISTENING HOURS <br> Sun–Thu,
+                            9:00
+                            AM–5:00 PM</p>
+                        <p class="text-sm leading-loose"><i
+                                class="bi bi-geo-alt pr-2 text-[1rem] text-amber-900"></i>CENTER
+                            LOCATION <br> Al-Yasmin Community Hub, Suite 4 (By
+                            confidential appointment)</p>
+                        <hr>
+                        <div class="flex gap-5">
+                            <span>CONNECT:</span>
+                            <a class="text-amber-900" href="">Instagram</a>
+                            <a class="text-amber-900" href="">LinkedIn</a>
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
+            </section>
+        </form>
+
     </main>
-    <footer class="bg-orange-100 py-10 px-7">
-    <div class="flex lg:gap-40 max-sm:flex-col">
-      <nav class="flex flex-col lg:w-[33%] gap-4">
-        <a class=" text-xl"><img src="./public/images/lOGO (1).svg" alt=""></a>
-        <a class=" text-[#382c28]">"Every woman deserves a new beginning."
-          Supporting women with dignity, care, and
-          empowerment.</a>
-      </nav>
-      <div class="flex lg:gap-20 max-sm:gap-8 max-sm:py-7 max-sm:flex-col">
-        <nav class="flex flex-col w-[80%] gap-2 ">
-          <h6 class=" font-semibold text-[#e59352] cursor-default">NAVIGATION</h6>
-          <a class="text-[#382c28] cursor-default">Home</a>
-          <a class="text-[#382c28] cursor-default">Our Programs</a>
-          <a class="text-[#382c28] cursor-default">Stories & Community</a>
-          <a class="text-[#382c28] cursor-default">Contact</a>
-        </nav>
-        <nav class="flex flex-col gap-5">
-          <h6 class=" font-semibold text-[#e59352] cursor-default">SAFETY & CONFIDENTIALITY</h6>
-          <a class="text-[#382c28] cursor-default lg:w-[80%]">This website is not an emergency response service. If you
-            are in immediate danger, please see our <span class="text-[#e59352] link">verified emergency resources</span></a>
-        </nav>
-      </div>
-    </div>
-    <hr class=" text-gray-500 mt-10" />
-    <div class="flex justify-between max-sm:items-center max-sm:flex-col">
-      <span class="  text-[#382c28] max-sm:text-center pt-3 ">© 2026 ATHAR – أثر <br class="lg:hidden"> Women's Support & Empowerment Center.</span>
-      <span class=" text-sm text-[#382c28] sm:text-center pt-3">Confidentiality & Informed Consent First</span>
-    </div>
-    </div>
-  </footer>
+    <footer class=" py-10 px-7 bg-[#acb298]">
+        <div class="flex lg:gap-40 max-sm:flex-col">
+            <nav class="flex flex-col lg:w-[33%] gap-4">
+                <a href="./index.html" class=" text-xl"><img src="./public/images/lOGO (1).svg" alt=""></a>
+                <a class=" text-[#382c28]">"Every woman deserves a new beginning."
+                    Supporting women with dignity, care, and
+                    empowerment.</a>
+            </nav>
+            <div class="flex lg:gap-20 max-sm:gap-8 max-sm:py-7 max-sm:flex-col">
+                <nav class="flex flex-col w-[80%] gap-2 ">
+                    <h6 class=" font-semibold text-[#aa5933] cursor-default">NAVIGATION</h6>
+                    <a href="./index.html" class="text-[#382c28] cursor-pointer hover:link">Home</a>
+                    <a href="./programs.html" class="text-[#382c28] cursor-pointer hover:link">Our Programs</a>
+                    <a href="./stories.html" class="text-[#382c28] cursor-pointer hover:link">Stories & Community</a>
+                    <a href="./contact.html" class="text-[#382c28] cursor-pointer hover:link">Contact</a>
+                </nav>
+                <nav class="flex flex-col gap-5">
+                    <h6 class=" font-semibold text-[#aa5933] cursor-default">SAFETY & CONFIDENTIALITY</h6>
+                    <a class="text-[#382c28] cursor-default lg:w-[80%]">This website is not an emergency response
+                        service. If you
+                        are in immediate danger, please see our <span class="text-[#aa5933] link">verified emergency
+                            resources</span></a>
+                </nav>
+            </div>
+        </div>
+        <hr class=" text-gray-500 mt-10" />
+        <div class="flex justify-between max-sm:items-center max-sm:flex-col">
+            <span class="  text-[#382c28] max-sm:text-center pt-3 ">© 2026 ATHAR – أثر <br class="lg:hidden"> Women's
+                Support & Empowerment Center.</span>
+            <span class=" text-sm text-[#382c28] sm:text-center pt-3">Confidentiality & Informed Consent First</span>
+        </div>
+        </div>
+    </footer>
 </body>
 
 </html>
