@@ -43,13 +43,11 @@ Project Structure
 
 athar/
 ├── index.html
-├── home.html
 ├── programs.html
 ├── stories.html
 ├── contact.html
 ├── public/
 │   └── css/
-├── assets/
 │   └── images/
 └── README.md
 
